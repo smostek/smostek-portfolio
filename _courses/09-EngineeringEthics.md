@@ -1,9 +1,11 @@
 ---
 layout: project
-title: Engineering Ethics
-description: MAE 4300 Project Writeup
-technologies: [N/A]
-image: /assets/images/boeing.png
+title: "MAE 4300: Engineering Ethics"
+description: On the roles and responsibilities of the professional engineer and their relationship with complex sociopolitical problems.
+banner: /assets/images/banners/EngineeringEthics_banner.jpg
+banner-alt: Now why would I choose the Boeing logo for my engineering ethics course?
+banner-offset: -115px
+date-text: "Fall 2025 | Semester 7"
 ---
 
 On 29 October, 2018, Lion Air Flight 610, carried by a Boeing 737 Max 8, crashed off the coast of Java.
@@ -14,7 +16,7 @@ In the last 20 years, there have been 330 deaths on commercial airline flights i
 
 How do such tragic mistakes occur? As with most things resulting from human action, the answer is that a large effect was generated from the combined effect of myriad small decisions.
 
-*This write-up and its placement on this website was an assignment for MAE 4300 Engineers and Society. I have chosen to leave it on the website as a record of how I analyze problems and of my commitment to thinking critically about systems both technical and political.*
+*This write-up and its inclusion on this website was the final assignment of this course. I have chosen to leave it on the website as a demonstration of my stlye of writing and anaylsis.*
 
 #### History
 In 2010, Airbus released the A320neo, delivering significant fuel efficiency benefits -- a benefit not only to the environment but also to airlines' fuel costs -- which consequently placed pressure on Boeing to deliver a competitve design. The result was the 737 Max.

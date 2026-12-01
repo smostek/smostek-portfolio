@@ -9,7 +9,6 @@ baseurl                  : "/smostek-portfolio"
 
 # Theme and Style
 theme: jekyll-theme-minimal
-color_scheme: desert # light/default, dark, desert, or aqua
 
 sass:
   style: compressed
@@ -20,7 +19,7 @@ permalink: /:categories/:title/
 collections:
   pages:
     output: true
-  projects:
+  courses:
     output: true
     permalink: /:collection/:path/
   jobs:
