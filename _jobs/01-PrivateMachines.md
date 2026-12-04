@@ -24,6 +24,9 @@ Every version of every component was designed separately in its own file, often 
 
 So I began my overhaul. Often working on weekends to avoid distraction, I began reconstructing everything from scratch, putting everything together in a more comprehensible and editable manner. This forced me to critically examine parts of the design I had taken for granted; suddenly all the idiosyncrasies snapped into focus and were within my power to raitonalize. I began researching DFM, and discovered that our servers were almost a perfect example of what *not* to do: small milled interior radii in deep channels; holes in sheet metal too close to bend lines; extraneous elements that increased machining operations. In the end, I would reduce the manufacturing cost of our chassis components by rouhgly 25%.
 
+<img src="{{'/assets/images/chassisFusion.png' | relative_url}}" alt="View of the design window of Fusion for the file I made to design all sheet metal components of the chassis together" width="100%" style="border: 1px solid #303030;">
+<p style="text-align: center; font-size: 0.9rem;">The Fusion file in which I redesigned the entire server chassis.</p>
+
 #### Thermal R&D
 Simultaneous to my chassis redesigns, I began researching something far more complicated. Inherent to the high security design of our server blades is an imposing heat transfer problem: the cpu is at least two thermal interfaces and four inches of metal away from the outside air. At TDP, the cpu would just barely remain below its maximum operating temperature. And then we tried sourcing a more powerful motherboard. 
 
